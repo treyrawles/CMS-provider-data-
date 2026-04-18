@@ -1,0 +1,24 @@
+# Raw bulk downloads — never commit these, they are multi-GB NDJSON.zst files
+data/raw/
+data/decompressed/
+data/*.ndjson
+data/*.zst
+data/*.zip
+
+# Analysis artifacts
+analysis/output/
+*.sqlite
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
